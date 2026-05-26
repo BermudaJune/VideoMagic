@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+data/*.log
+uploads/*
+outputs/*
+tests/
+scripts/
+docs/
+

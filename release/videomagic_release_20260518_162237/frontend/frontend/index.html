@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoMagic 首页</title>
+  <style>
+    :root{--bg:#f5f8ff;--bg2:#eef4ff;--card:rgba(255,255,255,.86);--line:#d9e5f7;--text:#0f2340;--muted:#5e7599;--primary:#1677ff;--primary2:#1ea7ff;--shadow:0 12px 30px rgba(20,60,120,.12)}
+    *{box-sizing:border-box} body{margin:0;font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);background:radial-gradient(900px 380px at 8% -8%,#dff0ff 0,transparent 62%),radial-gradient(760px 420px at 92% -7%,#dff9f2 0,transparent 65%),linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh}
+    .wrap{max-width:1120px;margin:22px auto;padding:0 14px}.hero{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px}.title{font-size:clamp(28px,3vw,42px);margin:0 0 10px}.sub{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px}.card h3{margin:0 0 8px}.card p{margin:0 0 10px;color:var(--muted);font-size:14px}
+    .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.btn{border:0;border-radius:10px;padding:10px 14px;color:#fff;text-decoration:none;font-weight:700;background:linear-gradient(90deg,var(--primary),var(--primary2));display:inline-block}.btn.sec{background:#617690}
+    .badge{display:inline-block;background:#eef6ff;border:1px solid #d4e7ff;border-radius:999px;padding:4px 10px;font-size:12px;color:#2a5482;margin-right:6px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1 class="title">VideoMagic</h1>
+      <p class="sub">科技现代简约风 · 视频换人 + 短信登录 + 人工充值 + 智能问答</p>
+      <div style="margin-top:10px">
+        <span class="badge">wan2.2-animate-mix</span>
+        <span class="badge">SMS Login</span>
+        <span class="badge">QA Agent + RAG</span>
+      </div>
+      <div class="btns">
+        <a class="btn" href="/console" target="_blank">打开控制台</a>
+        <a class="btn sec" href="/docs" target="_blank">查看 API 文档</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>用户工作台</h3>
+        <p>短信登录、上传素材、发起换人、查看任务状态与历史记录。</p>
+      </article>
+      <article class="card">
+        <h3>管理员后台</h3>
+        <p>可查看用户 ID 和欧布余额，支持手工增减欧布并记录日志。</p>
+      </article>
+      <article class="card">
+        <h3>智能助手</h3>
+        <p>支持知识库检索、链接补充和业务数据查询（余额/任务）。</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
+
