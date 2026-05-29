@@ -1,6 +1,15 @@
 ﻿# VideoMagic
 
 一个可运行的「视频换人 + 短信登录 + 人工充值 + QA 小助手」平台。
+<img width="1805" height="851" alt="image" src="https://github.com/user-attachments/assets/4dcacf38-af9e-4cab-86bf-744f266c298a" />
+<img width="1810" height="726" alt="image" src="https://github.com/user-attachments/assets/931cff70-f1c3-46ed-9439-35ff88751c95" />
+<img width="1332" height="858" alt="image" src="https://github.com/user-attachments/assets/77734932-55f2-4bc0-84c5-fcf1aedf1bff" />
+<img width="1812" height="842" alt="image" src="https://github.com/user-attachments/assets/8a592f6b-aa45-48ed-9784-cf515934b7bc" />
+<img width="1820" height="843" alt="image" src="https://github.com/user-attachments/assets/28f86ac4-2061-49f2-9c75-0d2bbffba96e" />
+
+
+
+
 
 ## 当前版本定位
 
@@ -169,6 +178,11 @@ python ingest_docs.py
 ```
 
 系统会生成 `data/knowledge_index.json`，QA 助手即可基于本地文档回答问题。
+
+## 初始账号密码
+
+管理员：Bermuda / 1234567890
+普通用户：bermuda / 1234567890
 
 ## 面试材料
 
